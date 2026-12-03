@@ -170,7 +170,7 @@ Follow these step-by-step instructions to set up the project locally:
 
 ### Step 1: Clone the Repository
 ```bash
-git clone https://github.com/emonhossen99/crm-inventory
+git clone https://github.com/ahmedhassen01/crm-inventory
 cd crm-inventory
 ```
 
@@ -195,7 +195,7 @@ DB_HOST=127.0.0.1
 DB_PORT=3306
 DB_DATABASE=crm_inventory_db
 DB_USERNAME=root
-DB_PASSWORD=
+DB_PASSWORD=your_password_here
 
 MAIL_MAILER=smtp
 MAIL_HOST=sandbox.smtp.mailtrap.io
