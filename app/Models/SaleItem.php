@@ -11,9 +11,14 @@ class SaleItem extends Model
         'product_id',
         'quantity',
         'unit_price',
-        'subtotal'
+        'subtotal',
     ];
-    
+
+    public function sale()
+    {
+        return $this->belongsTo(Sale::class);
+    }
+
     public function product()
     {
         return $this->belongsTo(Product::class);

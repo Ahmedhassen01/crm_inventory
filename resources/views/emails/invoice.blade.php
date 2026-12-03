@@ -69,7 +69,11 @@
             </tbody>
         </table>
 
-        <h3>Total Amount Paid: ${{ number_format($sale->total_amount, 2) }}</h3>
+        <h3>Invoice Total: ${{ number_format($sale->total_amount, 2) }}</h3>
+        <p>Amount Paid: ${{ number_format($sale->amount_paid, 2) }}</p>
+        @if ($sale->balance_due > 0)
+            <p><strong>Balance Due: ${{ number_format($sale->balance_due, 2) }}</strong></p>
+        @endif
         <p>Branch Location: {{ $sale->branch->name }}</p>
     </div>
 </body>
